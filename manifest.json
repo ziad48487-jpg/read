@@ -1,0 +1,10 @@
+{
+  "name": "Folio Reader",
+  "short_name": "Folio",
+  "description": "Personal web novel, fantasy & technical book reader with offline IndexedDB storage.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#181614",
+  "theme_color": "#181614",
+  "orientation": "any"
+}
